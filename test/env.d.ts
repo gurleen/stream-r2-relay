@@ -3,6 +3,8 @@ declare module "*?raw" {
   export default text;
 }
 
+type AppEnv = import("../src/env").Env;
+
 declare namespace Cloudflare {
-  interface Env extends import("../src/env").Env {}
+  interface Env extends AppEnv {}
 }

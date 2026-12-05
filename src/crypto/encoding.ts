@@ -38,7 +38,7 @@ export function hexToBytes(hex: string): Uint8Array<ArrayBuffer> {
   return out;
 }
 
-export async function hmacKey(secret: string, usages: KeyUsage[] = ["sign", "verify"]): Promise<CryptoKey> {
+export async function hmacKey(secret: string, usages: Array<"sign" | "verify"> = ["sign", "verify"]): Promise<CryptoKey> {
   return crypto.subtle.importKey("raw", utf8(secret), { name: "HMAC", hash: "SHA-256" }, false, usages);
 }
 
