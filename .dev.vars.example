@@ -1,0 +1,7 @@
+# Copy to .dev.vars for `pnpm dev` (wrangler dev). Never commit .dev.vars.
+STREAM_WEBHOOK_SECRET=dev-webhook-secret
+VIEWER_TOKEN_SECRET=dev-viewer-secret
+KEY_ENCRYPTION_SECRET=dev-kek-secret
+DEV_MODE=true
+# Point at the mock origin from demo/mock-stream-origin.mjs:
+STREAM_ORIGIN_BASE=http://localhost:8788
